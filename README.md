@@ -4,6 +4,8 @@
 
 A terminal-based stock ticker tool that renders historical price charts using Unicode braille characters. Get a quick visual of any stock's price history without leaving your terminal.
 
+![tick showing IBM 1-month price chart with braille rendering](docs/screenshot.png)
+
 ## Features
 
 - **Unicode Braille Charts**: Renders price history as line charts using braille characters (U+2800-U+28FF) for high-resolution terminal graphics
