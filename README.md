@@ -51,4 +51,7 @@ cargo install --path .
 
 ## About SDD
 
-This project was built as a smoke test for the SDD (Specification-Driven Development) workflow. SDD is a methodology where a detailed specification is written first, then a plan with tasks is derived from it, and finally the implementation follows the spec precisely. Every feature in this tool traces back to a formal requirement in the specification.
+This project was built as a smoke test for the [SDD](https://github.com/rhuss/cc-sdd) (Specification-Driven Development) Claude Code plugin. SDD is a methodology where a detailed specification is written first, then a plan with tasks is derived from it, and finally the implementation follows the spec precisely. Every feature in this tool traces back to a formal requirement in the specification.
+
+> [!NOTE]
+> The [cc-sdd](https://github.com/rhuss/cc-sdd) plugin is unmaintained and served as an experimental prototype for exploring specification-driven development workflows with Claude Code.
