@@ -25,3 +25,15 @@ Thumbs.db
 # Added by cargo
 
 /target
+
+# AI tool / dev artifacts
+**/.claude/
+**/.codex/
+**/.mcp.json
+**/.agents/
+**/.beads/
+**/.style/
+**/.specify/**
+!**/.specify/memory/
+!**/.specify/memory/**
+.playwright-mcp/
